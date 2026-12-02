@@ -11,13 +11,13 @@
       "asset": "archive@biber-ms.universal-darwin.tar.xz"
     },
     "archive/biber.aarch64-linux.tar.xz": {
-      "checksum": "73137352fc8cafef93ac04ca123a31ab983de62b8e642086ea590ee0105dee0f",
-      "release": "v2",
+      "checksum": "feefd4fd70addf277f5150effdf7c8f929ee45c8a6354bb4d623cb94de1193dd",
+      "release": "v1",
       "asset": "archive@biber.aarch64-linux.tar.xz"
     },
     "archive/biber.universal-darwin.tar.xz": {
-      "checksum": "ac95d8fdc742b83c8041d5437de844f4fceb70914f43cec626828f94feef7d72",
-      "release": "v1",
+      "checksum": "f1ede8fc9cde44f818f32f977d3d42c5a1390cfb1becbbe5a08da58d96249951",
+      "release": "v2",
       "asset": "archive@biber.universal-darwin.tar.xz"
     },
     "archive/cbfonts.tar.xz": {
@@ -67,8 +67,8 @@
     }
   },
   "archive": {
-    "checksum": "be0eb667072d1ef5c19a8e0c9c317ba334bee3e4d3b7bab52de00bd0fff150b5",
-    "release": "v1"
+    "checksum": "cfee58518c82596ae37f6d2c85eb67df9e851a8fcb6fd0efe6c5c6ddbfc4b39b",
+    "release": "v2"
   },
   "pending_delete": []
 }
