@@ -11,8 +11,8 @@
       "asset": "archive@biber-ms.universal-darwin.tar.xz"
     },
     "archive/biber.aarch64-linux.tar.xz": {
-      "checksum": "feefd4fd70addf277f5150effdf7c8f929ee45c8a6354bb4d623cb94de1193dd",
-      "release": "v1",
+      "checksum": "7fee2e465daed8c22a7e575e2fa9c14ca4aeef70a1e6848be58176d0227706ea",
+      "release": "v2",
       "asset": "archive@biber.aarch64-linux.tar.xz"
     },
     "archive/biber.universal-darwin.tar.xz": {
@@ -67,8 +67,8 @@
     }
   },
   "archive": {
-    "checksum": "cdd2c65592cdc0a49aae111209f3c7ad2e54f9e81383600851a7454c4aa1b50d",
-    "release": "v2"
+    "checksum": "42f745cf96dab3a91eee21a0c2d9f1b0ce9661fa6f926423a1674e01981933cb",
+    "release": "v1"
   },
   "pending_delete": []
 }
