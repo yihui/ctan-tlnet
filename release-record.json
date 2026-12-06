@@ -16,8 +16,8 @@
       "asset": "archive@biber.aarch64-linux.tar.xz"
     },
     "archive/biber.universal-darwin.tar.xz": {
-      "checksum": "86e586dd730857e9dfcb2532cc2dfb6401f2c554f61b0e945150e4c449536cb4",
-      "release": "v1",
+      "checksum": "f0b7741f494189d45a1db794981b088aa1737f0ae9749abb991c65655d794f90",
+      "release": "v2",
       "asset": "archive@biber.universal-darwin.tar.xz"
     },
     "archive/cbfonts.tar.xz": {
@@ -67,8 +67,8 @@
     }
   },
   "archive": {
-    "checksum": "42f745cf96dab3a91eee21a0c2d9f1b0ce9661fa6f926423a1674e01981933cb",
-    "release": "v1"
+    "checksum": "5aaf64d1850c0bc4633d25f14b1ddd09673b81cdeced0843110cfd7fad15b1fa",
+    "release": "v2"
   },
   "pending_delete": []
 }
