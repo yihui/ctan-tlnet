@@ -67,8 +67,8 @@
     }
   },
   "archive": {
-    "checksum": "02ccc4725bdda803cedc865cd927b108326939de3206b4fe6049a52d680e6b1a",
-    "release": "v2"
+    "checksum": "01cf8fff6ef60af8486c7f6c29a47c5851dfcfb20ff7eaf7f196220b9288616a",
+    "release": "v1"
   },
   "pending_delete": []
 }
