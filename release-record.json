@@ -64,11 +64,16 @@
       "checksum": "fe5fdf88be10fda6e8267e3b15d50ab70bc8384ee253b3d380597eb5acfb9ae5",
       "release": "v1",
       "asset": "archive@ciad-beamertheme.tar.xz"
+    },
+    "archive/yinshui.tar.xz": {
+      "checksum": "ce438e07b07060365410190b0f83627eaac08c96b26e2d7c035fa95f8ef58395",
+      "release": "v1",
+      "asset": "archive@yinshui.tar.xz"
     }
   },
   "archive": {
-    "checksum": "01cf8fff6ef60af8486c7f6c29a47c5851dfcfb20ff7eaf7f196220b9288616a",
-    "release": "v1"
+    "checksum": "f5fe6ee40e9215cd4efa707245725f0d70a6ae1c85716f8f11934c48d70c4cef",
+    "release": "v2"
   },
   "pending_delete": []
 }
