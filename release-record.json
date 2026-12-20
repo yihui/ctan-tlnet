@@ -41,8 +41,8 @@
       "asset": "archive@junicode.tar.xz"
     },
     "archive/lxgw-fonts.tar.xz": {
-      "checksum": "1d88b2e1ae07aee578b644bf963cc7970c0518f2ae093db6c119ab8823872e13",
-      "release": "v1",
+      "checksum": "36e2ce4e6e747dc9bd634a65e7fcf616ec27399805542502eb88c33fca93eede",
+      "release": "v2",
       "asset": "archive@lxgw-fonts.tar.xz"
     },
     "archive/nanumtype1.tar.xz": {
@@ -72,8 +72,8 @@
     }
   },
   "archive": {
-    "checksum": "334594dcb88680b3ad94302adcb80f972041e755584c3510941c98a534a99cdc",
-    "release": "v1"
+    "checksum": "0588f2e69194a29d43961f1a2842edf282e6443804440d2a551687efa6cb113e",
+    "release": "v2"
   },
   "pending_delete": []
 }
