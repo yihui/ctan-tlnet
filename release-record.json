@@ -72,8 +72,8 @@
     }
   },
   "archive": {
-    "checksum": "11fa055a58fb6799ce6001c5c530331af4a42c09b9254c26b31811a428782969",
-    "release": "v2"
+    "checksum": "6d3046b2ba8fa2d23a28289de54823b510fc2164553312082f7dbbb9210a7197",
+    "release": "v1"
   },
   "pending_delete": []
 }
