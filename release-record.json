@@ -61,8 +61,8 @@
       "asset": "archive@tlcockpit.tar.xz"
     },
     "archive/ciad-beamertheme.tar.xz": {
-      "checksum": "fe5fdf88be10fda6e8267e3b15d50ab70bc8384ee253b3d380597eb5acfb9ae5",
-      "release": "v1",
+      "checksum": "ec6d9354c54488b8db398fc91f3704d5a075ce78afeacec5a7d90e6b759031ca",
+      "release": "v2",
       "asset": "archive@ciad-beamertheme.tar.xz"
     },
     "archive/yinshui.tar.xz": {
@@ -72,8 +72,8 @@
     }
   },
   "archive": {
-    "checksum": "38bd7c47738232a51c884fa0695c3760a3088e3b98484ddd0d5c147fbd767f92",
-    "release": "v2"
+    "checksum": "3d7e8f926be243d369b44c5c9e68b5d94bdd458c20643fa83d7ed5309b82db9e",
+    "release": "v1"
   },
   "pending_delete": []
 }
